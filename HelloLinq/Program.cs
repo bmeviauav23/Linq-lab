@@ -25,7 +25,7 @@ static string GetInput()
 }
 
 string searchText;
-IEnumerable<Dog> Dogs = Dog.Repository.Values;
+IEnumerable<Dog> Dogs = DogRepository.Dogs.Values;
 
 while ((searchText = GetInput()).Length > 0)
 {
